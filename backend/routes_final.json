@@ -1,0 +1,16 @@
+{
+  "routes": [
+    "/openapi.json",
+    "/docs",
+    "/docs/oauth2-redirect",
+    "/redoc",
+    "/api/v1/auth/login",
+    "/api/v1/auth/register",
+    "/api/v1/chat/ping",
+    "/api/v1/chat/message",
+    "/api/v1/chat/conversations",
+    "/api/v1/chat/conversations/{conversation_id}",
+    "/",
+    "/debug/routes"
+  ]
+}

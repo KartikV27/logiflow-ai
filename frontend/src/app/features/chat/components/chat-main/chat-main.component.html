@@ -1,0 +1,62 @@
+<div class="chat-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <h2>{{ envName }}</h2>
+        <button class="btn-new-chat" (click)="startNewChat()">+ New Chat</button>
+      </div>
+      
+      <div class="conversation-list">
+        <div 
+          *ngFor="let conv of conversations" 
+          class="conversation-item"
+          [class.active]="conv.conversation_id === currentConversationId"
+          (click)="selectConversation(conv.conversation_id)">
+          <div class="conv-title">{{ conv.title }}</div>
+          <div class="conv-date">{{ conv.last_message_at | date:'short' }}</div>
+        </div>
+      </div>
+  
+      <div class="sidebar-footer">
+        <button class="btn-logout" (click)="logout()">Logout</button>
+      </div>
+    </div>
+  
+    <!-- Main Chat Area -->
+    <div class="chat-area">
+      <div class="messages" id="message-container">
+        <div *ngIf="messages.length === 0" class="empty-state">
+          <h3>Welcome to Logistics AI</h3>
+          <p>Ask about shipments, invoices, or bookings.</p>
+        </div>
+  
+        <div *ngFor="let msg of messages" class="message-wrapper" [ngClass]="msg.role">
+          <div class="message-bubble">
+            <div class="message-role">{{ msg.role | titlecase }}</div>
+            <div class="message-content" [innerHTML]="msg.content"></div> <!-- NOTE: In prod use specific markdown pipe -->
+            <div class="message-time">{{ msg.timestamp | date:'shortTime' }}</div>
+          </div>
+        </div>
+  
+        <div *ngIf="loading" class="message-wrapper assistant">
+            <div class="message-bubble loading">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+        </div>
+      </div>
+  
+      <div class="input-area">
+        <div class="input-wrapper">
+          <input 
+            [(ngModel)]="newMessage" 
+            (keyup.enter)="sendMessage()" 
+            placeholder="Type your query here..." 
+            [disabled]="loading"
+          />
+          <button (click)="sendMessage()" [disabled]="!newMessage.trim() || loading">
+            Send
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>

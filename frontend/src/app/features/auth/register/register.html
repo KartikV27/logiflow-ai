@@ -1,0 +1,37 @@
+<div class="register-container">
+    <div class="register-card">
+        <div class="header">
+            <h1>Create Account</h1>
+            <p>Join the Logistics AI Assistant</p>
+        </div>
+
+        <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+            <div class="form-group">
+                <label for="full_name">Full Name</label>
+                <input type="text" id="full_name" formControlName="full_name" placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" formControlName="email" placeholder="name@company.com">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" formControlName="password" placeholder="••••••••">
+            </div>
+
+            <div *ngIf="error" class="error-message">
+                {{ error }}
+            </div>
+
+            <button type="submit" [disabled]="loading || registerForm.invalid">
+                {{ loading ? 'Creating Account...' : 'Sign Up' }}
+            </button>
+        </form>
+
+        <div class="footer">
+            Already have an account? <a routerLink="/auth/login">Log in</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,41 @@
+# Logs and runtime metadata
+*.log
+*.pyc
+__pycache__/
+
+# Environments and credentials
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build and IDE outputs
+dist/
+tmp/
+out/
+.vscode/
+.idea/
+.angular/
+
+# Project Specific Database / Local Vector Store
+backend/chroma_db/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/api/__pycache__/
+backend/app/api/v1/__pycache__/
+backend/app/api/v1/endpoints/__pycache__/
+backend/app/core/__pycache__/
+backend/app/models/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/services/__pycache__/
+backend/app/utils/__pycache__/
+
+# OS files
+Thumbs.db
+db.json
+.DS_Store

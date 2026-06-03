@@ -1,0 +1,94 @@
+
+{
+    "_id" : "20bbd810-3bdc-4794-a938-d99f9f52cb07",
+    "IsActive" : true,
+    "InvoiceNo" : "-",
+    "InvoiceType" : 0,
+    "InvoiceStatus" : 0,
+    "PlaceofSupply" : "TAMIL NADU-33",
+    "CreatedByUser" : {
+        "Text" : "udhaya shankar"
+    },
+    "Booking" : {
+        "Text" : "LISHA-DEL00790"
+    },
+    "Customer" : {
+        "Text" : "ABISHEK",
+        "Data" : {
+            "Address1" : "ROMMA",
+            "Country" : "India-IN",
+            "State" : "JAMMU AND KASHMIR-1",
+            "City" : "CHENNAI434",
+            "PinCode" : "434343."
+        }
+    },
+    "Job" : {
+        "Text" : "LNKJB24250173"
+    },
+    "Salesperson" : {
+        "Text" : "Karthikeyan Palanivel"
+    },
+    "BankInfo" : {
+        "Name" : "ICICI",
+        "AccountNo" : "12345678910",
+        "Branch" : "Delhi"
+    },
+    "InvoiceCreationType" : "Booking"
+}
+{
+    "_id" : "0af4b890-4571-43b2-8977-81329987939a",
+    "EntityType" : "Invoice",
+    "ReferenceId" : "LNKBK25260188",
+    "Status" : "Pending",
+    "RequestedBy" : "kartik v",
+    "Metadata" : {
+        "InvoiceApproval" : {
+            "Invoice" : {
+                "Customer" : {
+                    "Text" : "001"
+                },
+                "Booking" : {
+                    "Text" : "LNKBK25260188"
+                },
+                "Job" : {
+                    "Text" : "AI2512LFD0001"
+                },
+                "GrandTotal" : 800.0,
+                "LineItems" : [ 
+                    {
+                        "Item" : "Airway Bill Fee (AWB Fee)",
+                        "TotalValue" : 678.0
+                    }
+                ]
+            }
+        }
+    }
+}
+{
+    "_id" : "5c912320-9fb8-4011-8002-808bee64e593",
+    "Name" : "ANTBUILD SOFTWARE PRIVATE LTD",
+    "GSTIN" : "33CIUPP6094B1ZW",
+    "City" : "KALLAKURICHI",
+    "State" : "TAMIL NADU-33",
+    "SalesPerson" : {
+        "Text" : "Karthikeyan Palanivel"
+    },
+    "ContactPersons" : [ 
+        {
+            "Name" : "test",
+            "Email" : "udhay@antbuild.in"
+        }
+    ]
+}
+{
+    "_id" : "87a81116-e626-4d90-bb13-1dbf58a3b7ff",
+    "JobNo" : "LNKJB24250173",
+    "Mbl_Mawb" : "MAWB001",
+    "Pol" : "Seattle Tacoma International Airport : SEA",
+    "Pod" : "Indira Gandhi International Airport : DEL",
+    "Status" : {
+        "Status" : "Job Completed"
+    },
+    "ServiceType" : "Air",
+    "ServiceSubType" : "Import"
+}

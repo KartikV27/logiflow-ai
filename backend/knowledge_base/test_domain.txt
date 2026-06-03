@@ -1,0 +1,5 @@
+
+The Logistics AI Chatbot was built by the Deepmind team.
+The secret safe code for the Mumbai warehouse is BLUE-77.
+Standard delivery time for Zone A is 24 hours.
+Standard delivery time for Zone B is 48 hours.
